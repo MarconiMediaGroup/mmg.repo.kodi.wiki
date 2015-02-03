@@ -25,7 +25,8 @@ Key | Format | Required | Value
 **URL** | String (URL) | Yes | The URL (playable by Kodi) for the video stream. Currently supports http playlists (.m3u8) and RTMP.
 **Active** | Integer | Yes | 0 to disable, 1 to enable.
 
-``json
+## Example Data
+```json
 {
   "ID": "mmg.kodi.turkishtv.channeldata",
   "Version": 1,
@@ -41,4 +42,4 @@ Key | Format | Required | Value
     }
   ]
 }
-``
+```
