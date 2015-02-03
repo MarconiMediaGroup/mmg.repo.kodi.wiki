@@ -1,7 +1,18 @@
-# mmg-kodi / docs / Spec-ChannelJSON
+# Turkish TV Add-On
+*JSON Specification*
 
-## Top-Level Keys
+## Channel Data
+* Retrievable at /services/turkishtv/channels.json
 
+### Top-Level Keys
+Key | Format | Value
+--- | ------ | -----
+**ID**  | String | Identifies the addon.
+**Version** | String | Identifies the data structure version. Generally, set to "1" until further releases.
+**Revised** | String | Date data was last updated in YYYY-MM-DD format.
+**Category** | Dictionary | Dictionary of available categories.
+
+### Category Dict Keys
 Key | Format | Value
 --- | ------ | -----
 **LabelStringID** | String | Numeric identifier found in the language resource files (under resources/language/*/strings.xml).
