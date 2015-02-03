@@ -16,11 +16,9 @@ Key | Format | Value
 Key | Format | Value
 --- | ------ | -----
 **LabelStringID** | String | Numeric identifier found in the language resource files (under resources/language/*/strings.xml).
-**Icon** | String (URL or File Path) | if relative file path, points to resources/media/icon.
-**FanArt** | String (URL or File Path) | if relative file path, points to resources/media/fanart.
-**Data** | Array | Array of available channels
+**Channel** | Dict | Dict of available channels
 
-## Data Array Keys
+## Channel Dict Keys
 Key | Format | Required | Value
 --- | ------ | -------- | -----
 **Label** | String | Yes | Name of the channel. Displayed to user.
