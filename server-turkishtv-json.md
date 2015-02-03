@@ -8,17 +8,15 @@
 Key | Format | Value
 --- | ------ | -----
 **ID**  | String | Identifies the addon.
-**Version** | String | Identifies the data structure version. Generally, set to "1" until further releases.
+**Version** | Integer | Identifies the data structure version. Generally, set to "1" until further releases.
 **Revised** | String | Date data was last updated in YYYY-MM-DD format.
-**Category** | Dictionary | Dictionary of available categories.
+**ChannelData** | Array | Array of dictionary elements
 
-### Category Dict Keys
-Key | Format | Value
---- | ------ | -----
-**LabelStringID** | String | Numeric identifier found in the language resource files (under resources/language/*/strings.xml).
-**Channel** | Dict | Dict of available channels
+### ChannelData Array
+* **Key** - String of CategoryIDs -- Numeric identifier found in the language resource files (under resources/language/*/strings.xml)
+* **Value** - Array of channel objects
 
-## Channel Dict Keys
+## Channel Objects
 Key | Format | Required | Value
 --- | ------ | -------- | -----
 **Label** | String | Yes | Name of the channel. Displayed to user.
@@ -26,3 +24,21 @@ Key | Format | Required | Value
 **StreamType** | String | Yes | Currently "Stream" only, representing a video stream that is handled by Kodi with a simple URL. Future development may include support for DailyMotion, uStream, Akamai CDN and other video streaming services requiring additional support to play.
 **URL** | String (URL) | Yes | The URL (playable by Kodi) for the video stream. Currently supports http playlists (.m3u8) and RTMP.
 **Active** | Integer | Yes | 0 to disable, 1 to enable.
+
+``json
+{
+  "ID": "mmg.kodi.turkishtv.channeldata",
+  "Version": 1,
+  "Revised": "20150203",
+  "ChannelData": [
+    {
+      "30010": [{
+        "Label": "",
+        "Icon": "",
+        "StreamType": "",
+        "URL": "",
+        "Active": 1}]
+    }
+  ]
+}
+``
